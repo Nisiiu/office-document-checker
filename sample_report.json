@@ -1,0 +1,21 @@
+{
+  "summary": "Heuristic review completed using retrieved office-document context.",
+  "findings": [
+    {
+      "issue": "Missing approval or sign-off reference",
+      "evidence": "The knowledge base suggests this document should include 'approval', but it was not found.",
+      "severity": "medium"
+    },
+    {
+      "issue": "Missing confidentiality statement",
+      "evidence": "The knowledge base suggests this document should include 'confidential', but it was not found.",
+      "severity": "medium"
+    }
+  ],
+  "recommended_actions": [
+    "Add any missing approval or signature details.",
+    "Confirm that key dates and confidentiality language are present.",
+    "Review the document against the retrieved policy context before final approval."
+  ],
+  "confidence": "medium"
+}

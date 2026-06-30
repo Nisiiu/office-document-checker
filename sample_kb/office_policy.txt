@@ -1,0 +1,6 @@
+Office document review checklist:
+- Every formal office document should include the document title.
+- Include the date or effective date.
+- Include approval or sign-off details.
+- Mention confidentiality if the document is sensitive.
+- Keep the language clear and consistent with office templates.
